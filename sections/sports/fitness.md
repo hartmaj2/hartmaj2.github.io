@@ -895,4 +895,37 @@ minutu běžky
 
 - squaty na jedné noze s trx
   - koleno nesmí jít před patu (musí zabírat hlavně zadek)
-  - nestát moc daleko vzadu 
+  - nestát moc daleko vzadu
+
+## Trénink 24.11.2026
+
+- kliky s dlaněmi směrem ven
+  - mělo by to být lepší na zápěstí, než standardní kliky
+
+- hamstring presses s nohama na trx
+  - nohy jsou za paty zavěšené na trx zhruba 20 čísel nad zemí
+  - zadek je ve vzduchu tak, aby tělo bylo rovné jako prkno
+  - přitahuji nohy co nejvíce k zadku (opravdu pořádně na max)
+
+- rotování lanama
+  - ramena nezvedám nahoru, ale držím je v přirozené poloze
+  - dělám oběma rukama symetrické a poměrně velké kružnice
+  - měla by z toho bolet hlavně ramena
+  - jedu cca 30 sekund
+
+- knee tucks u zdi
+  - jsem ve stojce u zdi 
+  - ruce dostatečně daleko, aby se mi vešla pokrčená kolena mezi trup a zeď
+
+- knee tucks ve stojce na hlavě
+  - to už je větší sranda
+
+- krabí crawl
+  - nepokrčovat ruce
+  - zkoušet přecházet mezi krabí pózou a standardní crawl pózou
+    - dělat přechod co nejpomaleji, ať se zaktivují svaly
+
+- přenášení váhy ve stojce na hlavě
+  - nohy jsou pokrčené
+  - kolena umístím na tricepsy
+  - poté se snažím jednu ruku odlepit na prsty a přenést váhu na stranu
