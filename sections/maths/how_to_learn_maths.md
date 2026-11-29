@@ -7,7 +7,21 @@ date: 2024-12-21
 permalink: /mathematics/learning
 ---
 
-# {{ page.title }}
+# Jak provozovat matematiku
+
+Občas se stane, že při řešení matematických či jiných úloh najednou přijdu na novou metodu, která mi zefektivní mé řešení matematických problémů či velice prohloubí pochopení matematiky jako celku. A kladu si pak otázku: Jaktože mi tohleto nikdo neřekl? Nebo spíš: Jaktože mě to nenapadlo dříve? Níže jsem se pokusil sepsat pár krátkých tipů k tomu, co mi pomohlo či stále pomáhá v mé matematické kariéře. 
+
+## Nejprve zmapovat problém z výšky, než zabřednu do konkrétností (a než rozjedu parní válec algebry)
+
+Občas se přistihnu, že začnu řezat předtím, než dvakrát změřím. Stává se to především u problémů, kde už vím, jak se mají řešit nějakou mechanickou metodou a neuvědomím si, že by mi stačilo se nad tím trochu zamyslet a třeba bych mohl k výsledku dojít nějakou chytrou úvahou.
+
+Hlavně je vždycky dobré se před kalkulací zamyslet nad tím, jak bude požadovaná věc, kterou se snažím získat vlastně vypadat. Co od ní očekávám atd. Občas se tím člověk vyhne spoustu zádrhelům.
+
+## Než se pokusíš něco užitečného dokázat, zkus to nejprve vyvrátit
+
+Při řešení úloh se mi často stává, že se zaměřím na dokazování nějaké užitečné vlastnosti o které ani nedává smysl ji vůbec chtít. Proč? Protože jakmile se na minutku zamyslím, tak najdu protipříklad. A i přesto se občas přistihnu, že stále padám do téhle pasti. Co z toho plyne za ponaučení? Zkoušet vždy obě cesty zároveň. Chvíli to zkoušet dokázat a hned na to chvíli přemýšlet o tom, zda to vůbec je rozumné chtít dokázat.
+
+Člověk takto většinou začne na tom, že chce dokázat nějakou silnou vlastnost, pak zjistí, že to musí trochu zeslabit a postupně konverguje k něčemu rozumnému. 
 
 ## Zkus to vymyslet sám, než si vyhledáš odpověď
 
