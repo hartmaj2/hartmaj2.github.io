@@ -25,11 +25,21 @@ Jo a taky dobře asertivní, v tom mě inspiruje také velmi moc!
 
 ## H
 
-Nejinteligentnější osoba, kterou znám. Mimo jiné ale také ohromně pozorná. Když si s ní povídáte, tak víte, že vás opravdu poslouchá. Snaží se pomoct a dává skvělé rady.
+Nejinteligentnější osoba, kterou znám. Mimo jiné ale také ohromně pozorná. Když si s ní povídáte, tak víte, že vás opravdu poslouchá. Snaží se pomoct a dává skvělé rady. 
+
+Obdivuju na ní také to, že i přes to, jak je schopná, tak jsem nikdy nezažil, že by se chovala ke mně nebo ke komukoliv jinému nějak arogantně či namyšleně. Naopak je velmi trpělivá a dokáže podpořit. Ani nevím, kolikrát už jsem si od ní nechával něco opakovaně vysvětlit a nikdy s tím neměla problém.
 
 Vlastně je i hodně pracovitá a dává si záležet na věcech, které ji přijdou důležité. Například i teď když spolu vedeme cvika z lineární algebry tak vidím, že se velmi snaží, aby studentům poskytovala co nejkvalitnější službu.
 
 Také velmi radostná a vyzařující takovou pozitivní energii.
+
+## JČ
+
+Spolulezec a kamarád, na kterém si cením spoustu věcí. Velmi se mi líbí, jak je společenský a komunikativní. Nebojí se s lidmi jen tak prohodit pár slov a občas i vyjádřit svůj nesouhlas s tím, jak debilně někdo jistí. To poslední zmíněné mi přijde jako skvělá vlastnost, jelikož spoustu lidí by nad takovou situací jen mávlo rukou a řeklo si, že není nutné se s nikým hádat.
+
+Celkově mě inspiruje v jeho důslednosti na bezpečnost během lezení. 
+
+Zároveň je velmi podporující a mám moc rád jeho humor a to, že se s ním můžu bavit opravdu o čemkoliv a nesoudí mě za to. Prostě, že před ním můžu být sám sebou.
 
 ## MS
 
@@ -43,11 +53,13 @@ Také se s ním dobře povídá, umí poradit i podpořit. Velmi milý.
 
 Pracovitý, velmi sociálně smýšlející a soucítící člověk. Jemu vděčím hodně za to, kým teď jsem. Pomohl a pomáhá mi stále. Spojuji si ho hlavně se slovem empatie a blízkost. Dokáže mě vyslyšet, když mi je úzko, i když mi je hezky.
 
-Hlavně je také velmi obětavý. Málo kdo toho pro druhé dělá tolik, jako on, myslím.
+Hlavně je také velmi obětavý. Málo kdo toho pro druhé dělá tolik, jako on.
 
 Je mi na něm velmi sympatické, že má velký smysl pro řád a konkrétnějí i pro pořádek. Takoví lidé mi obecně jsou velmi sympatičtí.
 
 Také rozumí mému občas střelenému humoru a je přede mnou sám sebou. Za to jsem moc vděčný.
+
+Také má velmi dobrou sociální, emoční a psychologickou inteligenci. Uvědomil jsem si to, když jsme se včera bavili ještě s A. a D. pokládal opravdu velmi dobře mířené otázky na A. Ohledně jejích priorit ve vztahu atd.
 
 ## K
 
@@ -134,3 +146,11 @@ Jsi skvělá mami!
 Tobě pak vděčím za to, že dodáváš mému obrazu barvy. Barvy, které jsem neměl tušení, že bych na svém obrazu chtěl mít, ale které se tam náramně hodí. Díky, že děláš můj obraz pestřejší a radostnější. Mám tě rád!
 
 No a co především, s tebou je to malování zábava :)
+
+Opravdu v mnoha věcech tě obdivuji. To, jak jsi šikovná. Že dokážeš háčkovat roztomilý medvídky a šít barevné mikiny. To jak jsi akční a nebojíš se zkoušet nové věci s otevřenou myslí. 
+
+Moc se mi na tobě líbí, že si dokážeš jít za svými sny a stát si za svými názory. 
+
+No a co nesmím vynechat je taky to, že i přes svou cílevědomost nezapomínáš na lidi kolem sebe. Že se snažíš pomáhat a zanechávat dobrou stopu. 
+
+Jsi opravdu skvělá osoba a doufám, že to víš!
