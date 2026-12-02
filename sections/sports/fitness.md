@@ -929,3 +929,19 @@ minutu běžky
   - nohy jsou pokrčené
   - kolena umístím na tricepsy
   - poté se snažím jednu ruku odlepit na prsty a přenést váhu na stranu
+
+## Trénink 1.12.2026
+
+- shyby 
+  - mířit na 8 shybů vždy (kombinace s gumou / bez gumy)
+
+- pike pushups na bedně
+  - je možné si dát ještě jednu mini bedýnku pod ruce, abych mohl jít hlouběji
+
+- holubičky
+  - držet pevně chodidlo v neploché pozici
+  - držím kettlbell v ruce u stojné nohy
+  - druhá ruka se natahuje do strany
+
+- plank na balóně
+  - nezvedat nohu moc vysoko, ale spíš ji tam držet dlouho
